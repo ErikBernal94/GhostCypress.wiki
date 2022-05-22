@@ -40,3 +40,36 @@
 | login, ir a configuración, crear colaborador con email invalido                   | x |  |   | negativo |
 | login, ir a configuración, crear colaborador con email que ya exista              |   |  | x | negativo |
 | login, ir a configuración, crear colaborador con email vacío                      |   |  | x | negativo |
+| login, configuración general, título con 149 caracteres                                    |   |  | x | positivo |
+| login, configuración general, título con 150 caracteres                                    |   |  | x | positivo |
+| login, configuración general, título con 151 caracteres                                    |   |  | x | negativo |
+| login, configuración general, título con caracteres especiales                             |   |  | x | positivo |
+| login, configuración general, título vacío                                                 |   |  | x | positivo |
+| login, configuración general, descripción con 199 caracteres                               |   |  | x | positivo |
+| login, configuración general, descripción con 200 caracteres                               |   |  | x | positivo |
+| login, configuración general, descripción con 201 caracteres                               |   |  | x | negativo |
+| login, configuración general, lenguaje con numeros                                         | x |  |   | positivo |
+| login, configuración general, lenguaje con caracteres especiales                           |   |  | x | positivo |
+| login, configuración general, lenguaje correcto                                            |   |  | x | positivo |
+| login, configuración general, título metadata con caracteres especiales                    |   |  | x | positivo |
+| login, configuración general, título tag vacío                                             |   |  | x | negativo |
+| login, configuración general, descripción metadata 499 caracteres                          |   |  | x | positivo |
+| login, configuración general, descripción metadata 500 caracteres                          |   |  | x | positivo |
+| login, configuración general, descripción de metadata 501 caracteres                       |   |  | x | negativo |
+| login, configuración general, social account url válida                                    |   |  |   | positivo |
+| login, configuración general, social account url vacía                                     |   |  | x | positivo |
+| login, configuración general, título de metadata 299 caracteres                            |   |  | x | positivo |
+| login, configuración general, título de metadata 300 caracteres                            |   |  | x | positivo |
+| login, configuración general, título de metadata 301 caracteres                            |   |  | x | negativo |
+| login, configuración general, título de twitter de metadata 299 caracteres                 |   |  | x | positivo |
+| login, configuración general, título de twitter de metadata 300 caracteres                 |   |  | x | positivo |
+| login, configuración general, título de twitter de metadata 301 caracteres                 |   |  | x | negativo |
+| login, configuración general, descripción de twitter de metadata 299 caracteres            |   |  | x | positivo |
+| login, configuración general, descripción de twitter de metadata 300 caracteres            |   |  | x | positivo |
+| login, configuración general, descripción de twitter de metadata 301 caracteres            |   |  | x | negativo |
+| login, configuración general, título de facebook de metadata 299 caracteres                |   |  | x | positivo |
+| login, configuración general, título de facebook de metadata 300 caracteres                |   |  | x | positivo |
+| login, configuración general, título de facebook de metadata 301 caracteres                |   |  | x | negativo |
+| login, configuración general, descripción de facebook de metadata 299 caracteres           |   |  | x | positivo |
+| login, configuración general, descripción de twitter de metadata 300 caracteres            |   |  | x | positivo |
+| login, configuración general, descripción de facebook de metadata 301 caracteres           |   |  | x | negativo |
