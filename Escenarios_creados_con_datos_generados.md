@@ -61,15 +61,15 @@
 | login, configuración general, título de metadata 299 caracteres                            |   |  | x | positivo |
 | login, configuración general, título de metadata 300 caracteres                            |   |  | x | positivo |
 | login, configuración general, título de metadata 301 caracteres                            |   |  | x | negativo |
-| login, configuración general, título de twitter de metadata 299 caracteres                 |   |  | x | positivo |
-| login, configuración general, título de twitter de metadata 300 caracteres                 |   |  | x | positivo |
-| login, configuración general, título de twitter de metadata 301 caracteres                 |   |  | x | negativo |
-| login, configuración general, descripción de twitter de metadata 299 caracteres            |   |  | x | positivo |
-| login, configuración general, descripción de twitter de metadata 300 caracteres            |   |  | x | positivo |
-| login, configuración general, descripción de twitter de metadata 301 caracteres            |   |  | x | negativo |
-| login, configuración general, título de facebook de metadata 299 caracteres                |   |  | x | positivo |
-| login, configuración general, título de facebook de metadata 300 caracteres                |   |  | x | positivo |
-| login, configuración general, título de facebook de metadata 301 caracteres                |   |  | x | negativo |
-| login, configuración general, descripción de facebook de metadata 299 caracteres           |   |  | x | positivo |
-| login, configuración general, descripción de twitter de metadata 300 caracteres            |   |  | x | positivo |
-| login, configuración general, descripción de facebook de metadata 301 caracteres           |   |  | x | negativo |
+| login, configuración general, título de twitter 299 caracteres                             |   |  | x | positivo |
+| login, configuración general, título de twitter 300 caracteres                             |   |  | x | positivo |
+| login, configuración general, título de twitter 301 caracteres                             |   |  | x | negativo |
+| login, configuración general, descripción de twitter 299 caracteres                        |   |  | x | positivo |
+| login, configuración general, descripción de twitter 300 caracteres                        |   |  | x | positivo |
+| login, configuración general, descripción de twitter 301 caracteres                        |   |  | x | negativo |
+| login, configuración general, título de facebook 299 caracteres                            |   |  | x | positivo |
+| login, configuración general, título de facebook 300 caracteres                            |   |  | x | positivo |
+| login, configuración general, título de facebook 301 caracteres                            |   |  | x | negativo |
+| login, configuración general, descripción de facebook 299 caracteres                       |   |  | x | positivo |
+| login, configuración general, descripción de twitter 300 caracteres                        |   |  | x | positivo |
+| login, configuración general, descripción de facebook 301 caracteres                       |   |  | x | negativo |
