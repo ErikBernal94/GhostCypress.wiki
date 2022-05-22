@@ -23,3 +23,20 @@
 | Crear tag con nombre válido y en la sección de metadata, agregar meta título con 299 caracteres.| x || x| positivo
 | Crear tag con nombre válido y en la sección de metadata, agregar meta título con 300 caracteres.|x   || x| positivo
 | Crear tag con nombre válido y en la sección de metadata, agregar meta título con 301 caracteres.| x  || x|negativo
+| login, crear tag con twitter card que tenga metatítulo de 299 caracteres          | x |  | x | positivo |
+| login, crear tag con twitter card que tenga metatítulo de 300 caracteres          | x |  | x | positivo |
+| login, crear tag con twitter card que tenga metatítulo de 301 caracteres          | x |  | x | negativo |
+| login, crear tag con twitter card que tenga descripción de 499 caracteres         | x |  | x | positivo |
+| login, crear tag con twitter card que tenga descripción de 500 caracteres         | x |  | x | positivo |
+| login, crear tag con twitter card que tenga descripción de 501 caracteres         | x |  | x | negativo |
+| login, crear tag con twitter card que tenga descripción con caracteres especiales | x |  | x | positivo |
+| login, crear tag con facebook card que tenga metatítulo de 299 caracteres         | x |  | x | positivo |
+| login, crear tag con facebook card que tenga metatítulo de 300 caracteres         | x |  | x | positivo |
+| login, crear tag con facebook card que tenga metatítulo de 301 caracteres         | x |  | x | negativo |
+| login, crear tag con facebook card que tenga descripción de 499 caracteres        | x |  | x | positivo |
+| login, crear tag con facebook card que tenga descripción de 500 caracteres        | x |  | x | positivo |
+| login, crear tag con facebook card que tenga descripción de 501 caracteres        | x |  | x | negativo |
+| login, ir a configuración, crear colaborador con email válido                     |   |  | x | positivo |
+| login, ir a configuración, crear colaborador con email invalido                   | x |  |   | negativo |
+| login, ir a configuración, crear colaborador con email que ya exista              |   |  | x | negativo |
+| login, ir a configuración, crear colaborador con email vacío                      |   |  | x | negativo |
