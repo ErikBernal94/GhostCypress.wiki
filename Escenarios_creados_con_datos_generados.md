@@ -1,21 +1,48 @@
 | Escenario | Aleatorio | PseudoAleatorio | A priori| Tipo escenario |
 | ------------- | ------------- | ---------------- |------ | ----- |
-| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
-| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
-| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
-| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
-| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
-| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
-| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
-| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
-| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
-| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
-| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
-| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
-| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
-| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
-| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
-| 49. Login, crear tag con nombre válido y en la sección de metadata, agregar descripción con caracteres especiales  | x  | | x | positivo|
+| 1. Login, sin datos |   | | x | negativo|
+| 2. Login, con correo sin contraseña  |   | | x | negativo|
+| 3. Login, sin correo contraseña válida  |   | | x | negativo|
+| 4. Login, correo no existente formato correo  |   | x|  | negativo|
+| 5. Login, correo sin formato |  x | |  | negativo|
+| 6. Login, correo válido con contraseña invalida  |   | | x | negativo|
+| 7. Login, correo válido con contraseña valida  |   | | x | positivo|
+| 8. Login, crear post sin datos  |   | | x | negativo|
+| 9. Login, crear post, solo titulo  |   |x |  | positivo|
+| 10. Login, crear post, solo descripción  | x  | |  | positivo|
+| 11. Login, crear post, titulo con longitud de 254  |  x | |  | positivo|
+| 12. Login, crear post, titulo con longitud de 255  |   |x | | positivo|
+| 13. Login, crear post, titulo con longitud de 256  |   | x|  | negativo|
+| 14. Login, crear post, titulo con números  | x  | |  | negativo|
+| 15. Login, crear post, titulo con caracteres especiales  |  x | |  | positivo|
+| 16. Login, crear post, titulo con alfanumerico  | x   | | | positivo|
+| 17. Login, crear post, descripción con números  |  x | |  | positivo|
+| 18. Login, crear post, descripción con caracteres especiales  |  x | |  | positivo|
+| 19. Login, crear post, descripción con alfanuméricos  |  x | |  | positivo|
+| 20. Login, crear pagina sin datos |   | | x | negativo|
+| 21. Login, crear page, solo titulo  |   | x |  | positivo|
+| 22. Login, crear pagina, solo descripción  |   |x |  | positivo|
+| 23. Login, crear página, titulo con longitud de 254  |   |x |  | positivo|
+| 24. Login, crear página, titulo con longitud de 255  |   | | x | positivo|
+| 25. Login, crear página, titulo con longitud de 256  |   | | x | negativo|
+| 26. Login, crear pagina, titulo con números  | x  | |  | positivo|
+| 27. Login, crear página, titulo con caracteres especiales  |x| |  | positivo|
+| 28. Login, crear página, titulo con alfanumérico  |  x | |  | positivo|
+| 29. Login, crear página, descripción con números  |  x | |  | positivo|
+| 30. Login, crear página, descripción con caracteres especiales  |  x | |  | positivo|
+| 31. Login, crear página, descripción con alfanuméricos  |  x | |  | positivo|
+| 32. Login, members, new member, sin datos  |   | | x | negativo|
+| 33. Login, members, new member, nombre con 190 caracteres  |   | x|  | positivo|
+| 34. Login, members, new member, nombre con 191 caracteres  |   | x|  | positivo|
+| 35. Login, members, new member, nombre con 192 caracteres  |   | x| | negativo|
+| 36. Login, members, new member, email invalido  | x  | |  | negativo|
+| 37. Login, members, new member, email válido |   | | x | positivo|
+| 38. Login, members, new member, nombre con caracteres especiales  | x  | |  | positivo|
+| 38. Login, members, new member, nombre con caracteres especiales  | x  | |  | positivo|
+| 38. Login, members, new member, nombre con caracteres especiales  | x  | |  | positivo|
+| 38. Login, members, new member, nombre con caracteres especiales  | x  | |  | positivo|
+| 38. Login, members, new member, nombre con caracteres especiales  | x  | |  | positivo|
+| 39. Login, crear tag con nombre válido y en la sección de metadata, agregar descripción con caracteres especiales  | x  | | x | positivo|
 | 50. Login, crear con nombre válido y en la sección de metadata, agregar url con caracteres especiales.  |   | | x | negativo|
 | 51. Login, crear tag con campos vacíos  |   | | x | negativo|
 | 52. Login, crear tag con caracteres especiales en el campo nombre.  |   | | x | positivo |
