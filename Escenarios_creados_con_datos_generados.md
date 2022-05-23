@@ -38,11 +38,16 @@
 | 36. Login, members, new member, email invalido  | x  | |  | negativo|
 | 37. Login, members, new member, email válido |   | | x | positivo|
 | 38. Login, members, new member, nombre con caracteres especiales  | x  | |  | positivo|
-| 38. Login, members, new member, nombre con caracteres especiales  | x  | |  | positivo|
-| 38. Login, members, new member, nombre con caracteres especiales  | x  | |  | positivo|
-| 38. Login, members, new member, nombre con caracteres especiales  | x  | |  | positivo|
-| 38. Login, members, new member, nombre con caracteres especiales  | x  | |  | positivo|
-| 39. Login, crear tag con nombre válido y en la sección de metadata, agregar descripción con caracteres especiales  | x  | | x | positivo|
+| 39. Login, members, new member, nombre con caracteres alfanuméricos | x |  |  | positivo|
+| 40. Login, members, members, nuevo miembro con correo existente  |   | | x | negativo|
+| 41. Login, members, new member, label con caracteres especiales  | x  | |  | positivo|
+| 42. Login, members, new member, nota con caracteres especiales  | x  | |  | positivo|
+| 43. Login, members, new member, nota con 499 caracteres  |   | x|  | positivo|
+| 44. Login, members, new member, nota con 500 caracteres especiales  |   |x |  | positivo|
+| 45. Login, members, new member, nota con 501 caracteres especiales  |   | x|  | negativo|
+| 46. Login, members, new member, label con espacio  |  x | |  | positivo|
+| 46. Login, members, new member, todos los campos validos  |   | | x | positivo|
+| 47. Login, crear tag con nombre válido y en la sección de metadata, agregar descripción con caracteres especiales  | x  | | x | positivo|
 | 50. Login, crear con nombre válido y en la sección de metadata, agregar url con caracteres especiales.  |   | | x | negativo|
 | 51. Login, crear tag con campos vacíos  |   | | x | negativo|
 | 52. Login, crear tag con caracteres especiales en el campo nombre.  |   | | x | positivo |
