@@ -1,38 +1,39 @@
 | Escenario | Aleatorio | PseudoAleatorio | A priori| Tipo escenario |
 | ------------- | ------------- | ---------------- |------ | ----- |
-| 51. Crear Tags, con campos vacíos  |   | | x | negativo|
-| 52. Crear Tag, con caracteres especiales en el campo nombre.  |   | | x | positivo |
-| 53. Crear tag con 190 caracteres en el campo nombre. |   | | x | positivo|
-| 54. Crear tag con 191 caracteres en el campo nombre.  |   || x | positivo|
-| 55. Crear tag con 192 caracteres en el campo nombre.  |   || x | negativo|
-| 56. Crear tag con nombre valido y color en formato hexadecimal.  | x  | | x| positivo|
-| 57. Crear tag con nombre válido y color sin formato hexadecimal.  | x  || x| negativo
-| 58. Crear tag con nombre válido y 499 caracteres en el campo descripción  | x  || x| positivo
-| 59. Crear tag con nombre válido y 500 caracteres en el campo descripción.  | x  || x| positivo
-| 60. Crear tag con nombre válido y 501 caracteres en el campo descripción.  | x  ||x | negativo
-| 61. Crear tag con nombre inválido, luego editar por nombre valido y guardar.|  x || | negativo
-| 62. Crear tag con nombre válido y caracteres especiales en el campo descripción.  | x  || x| positivo
-| 63. Crear tag con nombre válido y caracteres alfanuméricos en el campo descripción.  | x|| | positivo|
-| 64. Crear tag con nombre válido y en la sección de metadata, agregar meta título con caracteres especiales  | x||x| positivo
-| 65. Crear tag con nombre válido y en la sección de metadata, agregar meta título con caracteres alfanuméricos  |x||| positivo
-| 66. Crear tag con nombre válido y en la sección de metadata, agregar descripción con 499 caracteres.  | x  ||x | positivo
-| 67. Crear tag con nombre válido y en la sección de metadata, agregar descripción con 500 caracteres.  | x ||x | positivo
-| 68. Crear tag con nombre válido y en la sección de metadata, agregar descripción con 501 caracteres  |x  || x| negativo
-| 69. Crear tag con nombre válido y en la sección de metadata, agregar url válida  |x  ||x| positivo
-| 70. Crear tag con nombre válido y en la sección de metadata, agregar url inválida.  | x  || |negativo
-| 71. Crear tag con nombre válido y en la sección de metadata, agregar meta título con 299 caracteres.| x || x| positivo
-| 72. Crear tag con nombre válido y en la sección de metadata, agregar meta título con 300 caracteres.|x   || x| positivo
-| 73. Crear tag con nombre válido y en la sección de metadata, agregar meta título con 301 caracteres.| x  || x|negativo
-| 74. login, crear tag con twitter card que tenga metatítulo de 299 caracteres          | x |  | x | positivo |
-| 75. login, crear tag con twitter card que tenga metatítulo de 300 caracteres          | x |  | x | positivo |
-| 76. login, crear tag con twitter card que tenga metatítulo de 301 caracteres          | x |  | x | negativo |
+| 50. Login, crear con nombre válido y en la sección de metadata, agregar url con caracteres especiales.  |   | | x | negativo|
+| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
+| 52. Login, crear tag con caracteres especiales en el campo nombre.  |   | | x | positivo |
+| 53. Login, crear tag con 190 caracteres en el campo nombre. |   | | x | positivo|
+| 54. Login, crear tag con 191 caracteres en el campo nombre.  |   || x | positivo|
+| 55. Login, crear tag con 192 caracteres en el campo nombre.  |   || x | negativo|
+| 56. Login, crear tag con nombre valido y color en formato hexadecimal.  | x  | | x| positivo|
+| 57. Login, crear tag con nombre válido y color sin formato hexadecimal.  | x  || x| negativo
+| 58. Login, crear tag con nombre válido y 499 caracteres en el campo descripción  | x  || x| positivo
+| 59. Login, crear tag con nombre válido y 500 caracteres en el campo descripción.  | x  || x| positivo
+| 60. Login, crear tag con nombre válido y 501 caracteres en el campo descripción.  | x  ||x | negativo
+| 61. Login, crear tag con nombre inválido, luego editar por nombre valido y guardar.|  x || | negativo
+| 62. Login, crear tag con nombre válido y caracteres especiales en el campo descripción.  | x  || x| positivo
+| 63. Login, crear tag con nombre válido y caracteres alfanuméricos en el campo descripción.  | x|| | positivo|
+| 64. Login, crear tag con nombre válido y en la sección de metadata, agregar meta título con caracteres especiales  | x||x| positivo
+| 65. Login, crear tag con nombre válido y en la sección de metadata, agregar meta título con caracteres alfanuméricos  |x||| positivo
+| 66. Login, crear tag con nombre válido y en la sección de metadata, agregar descripción con 499 caracteres.  | x  ||x | positivo
+| 67. Login, crear tag con nombre válido y en la sección de metadata, agregar descripción con 500 caracteres.  | x ||x | positivo
+| 68. Login, crear tag con nombre válido y en la sección de metadata, agregar descripción con 501 caracteres  |x  || x| negativo
+| 69. Login, crear tag con nombre válido y en la sección de metadata, agregar url válida  |x  ||x| positivo
+| 70. Login, crear tag con nombre válido y en la sección de metadata, agregar url inválida.  | x  || |negativo
+| 71. Login, crear tag con nombre válido y en la sección de metadata, agregar meta título con 299 caracteres.| x || x| positivo
+| 72. Login, crear tag con nombre válido y en la sección de metadata, agregar meta título con 300 caracteres.|x   || x| positivo
+| 73. Login, crear tag con nombre válido y en la sección de metadata, agregar meta título con 301 caracteres.| x  || x|negativo
+| 74. login, crear tag con twitter card que tenga meta título de 299 caracteres          | x |  | x | positivo |
+| 75. login, crear tag con twitter card que tenga meta título de 300 caracteres          | x |  | x | positivo |
+| 76. login, crear tag con twitter card que tenga meta título de 301 caracteres          | x |  | x | negativo |
 | 77. login, crear tag con twitter card que tenga descripción de 499 caracteres         | x |  | x | positivo |
 | 78. login, crear tag con twitter card que tenga descripción de 500 caracteres         | x |  | x | positivo |
 | 79. login, crear tag con twitter card que tenga descripción de 501 caracteres         | x |  | x | negativo |
 | 80. login, crear tag con twitter card que tenga descripción con caracteres especiales | x |  | x | positivo |
-| 81. login, crear tag con facebook card que tenga metatítulo de 299 caracteres         | x |  | x | positivo |
-| 82. login, crear tag con facebook card que tenga metatítulo de 300 caracteres         | x |  | x | positivo |
-| 83. login, crear tag con facebook card que tenga metatítulo de 301 caracteres         | x |  | x | negativo |
+| 81. login, crear tag con facebook card que tenga meta título de 299 caracteres         | x |  | x | positivo |
+| 82. login, crear tag con facebook card que tenga meta título de 300 caracteres         | x |  | x | positivo |
+| 83. login, crear tag con facebook card que tenga meta título de 301 caracteres         | x |  | x | negativo |
 | 84. login, crear tag con facebook card que tenga descripción de 499 caracteres        | x |  | x | positivo |
 | 85. login, crear tag con facebook card que tenga descripción de 500 caracteres        | x |  | x | positivo |
 | 86. login, crear tag con facebook card que tenga descripción de 501 caracteres        | x |  | x | negativo |
@@ -48,7 +49,7 @@
 | 96. login, configuración general, descripción con 199 caracteres                               |   |  | x | positivo |
 | 97. login, configuración general, descripción con 200 caracteres                               |   |  | x | positivo |
 | 98. login, configuración general, descripción con 201 caracteres                               |   |  | x | negativo |
-| 99. login, configuración general, lenguaje con numeros                                         | x |  |   | positivo |
+| 99. login, configuración general, lenguaje con números                                         | x |  |   | positivo |
 | 100. login, configuración general, lenguaje con caracteres especiales                           |   |  | x | positivo |
 | 101. login, configuración general, lenguaje correcto                                            |   |  | x | positivo |
 | 102. login, configuración general, título metadata con caracteres especiales                    |   |  | x | positivo |
