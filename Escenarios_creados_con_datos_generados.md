@@ -1,5 +1,20 @@
 | Escenario | Aleatorio | PseudoAleatorio | A priori| Tipo escenario |
 | ------------- | ------------- | ---------------- |------ | ----- |
+| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
+| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
+| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
+| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
+| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
+| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
+| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
+| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
+| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
+| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
+| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
+| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
+| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
+| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
+| 51. Login, crear tag con campos vacíos  |   | | x | negativo|
 | 49. Login, crear tag con nombre válido y en la sección de metadata, agregar descripción con caracteres especiales  | x  | | x | positivo|
 | 50. Login, crear con nombre válido y en la sección de metadata, agregar url con caracteres especiales.  |   | | x | negativo|
 | 51. Login, crear tag con campos vacíos  |   | | x | negativo|
